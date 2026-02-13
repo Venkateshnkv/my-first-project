@@ -1,0 +1,7 @@
+payment_id,customer_id,amount,date,payment_mode
+P001,C001,1000,2025-08-05,Credit
+P002,C002,200,2025-08-05,UPI
+P003,C003,700,2025-08-06,Cash
+P004,C005,300,2025-08-06,Credit
+P005,C006,1500,2025-08-07,Debit
+P006,C004,100,2025-08-07,Cash

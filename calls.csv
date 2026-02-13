@@ -1,0 +1,8 @@
+call_id,customer_id,duration,call_type,date
+CL001,C001,300,International,2025-08-01
+CL002,C002,30,Local,2025-08-01
+CL003,C003,200,STD,2025-08-02
+CL004,C001,400,International,2025-08-03
+CL005,C005,50,Local,2025-08-03
+CL006,C006,600,International,2025-08-04
+CL007,C004,20,Local,2025-08-04

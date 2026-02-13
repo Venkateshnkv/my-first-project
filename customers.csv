@@ -1,0 +1,7 @@
+customer_id,name,region,plan_type
+C001,Amit,North,Postpaid
+C002,Neha,South,Prepaid
+C003,Ravi,East,Postpaid
+C004,John,West,Prepaid
+C005,Meena,North,Postpaid
+C006,Ali,South,Postpaid
